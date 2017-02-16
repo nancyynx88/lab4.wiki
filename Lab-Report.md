@@ -11,6 +11,7 @@ Another dataset was applied to the program. The category of the new dataset are:
 Analysis of the result:
 Each category has 30-33 pictures for training purposes. And 33 for testing.
 Since the training numbers are too little and so close to the testing image. The accuracy is not very high, it's only 0.196. The confusion matrix and the accuracy are shown in the below picture:
-https://github.com/nancyynx88/lab4/blob/master/lab4d.JPG
+![](https://github.com/nancyynx88/lab4/blob/master/lab4d.JPG)
 
-
+The purpose of the image classification:
+I think it's for convenient for people. In machine language, when you input a picture, you don't always need to put a label with it. Also, when you are processing a lot of images, it's hard for people to label them all. The computer can do the labeling work automatically and faster.
