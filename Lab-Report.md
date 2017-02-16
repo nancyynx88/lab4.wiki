@@ -8,6 +8,10 @@ For the lab tutorial sample, the accuracy I got is 0.16. The confusion matrix an
 Description of Dataset:
 Another dataset was applied to the program. The category of the new dataset are: "accordion", "airplanes", "anchor", "ant", "barrel", "bass", "beaver", "binocular", "bonsai".
 
+Below is the source code of my program:
+
+https://github.com/nancyynx88/lab4/blob/master/IPApp.scala
+
 Analysis of the result:
 Each category has 30-33 pictures for training purposes. And 33 for testing.
 Since the training numbers are too little and so close to the testing image. The accuracy is not very high, it's only 0.196. The confusion matrix and the accuracy are shown in the below picture:
