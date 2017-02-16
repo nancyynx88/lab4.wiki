@@ -14,4 +14,4 @@ Since the training numbers are too little and so close to the testing image. The
 ![](https://github.com/nancyynx88/lab4/blob/master/lab4d.JPG)
 
 The purpose of the image classification:
-I think it's for convenient for people. In machine language, when you input a picture, you don't always need to put a label with it. Also, when you are processing a lot of images, it's hard for people to label them all. The computer can do the labeling work automatically and faster.
+In my opinion, it's for convenient of human being. In machine language, when you input a picture, you don't always need to put a label with it. Also, when you are processing a lot of images, it's hard for people to label them all. The computer can do the labeling work automatically and faster.
